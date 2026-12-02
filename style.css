@@ -18,3 +18,39 @@ nav a {
 	color: white;
 	margin-right: 20px;
 }
+.prodotto {
+	background-color: white;
+	padding: 20px;
+	margin: 20px 0;
+	border: 1px solid #dddddd;
+	border-radius: 10px;
+}
+ 
+.prodotto img {
+	max-width: 200px;
+	height: auto;
+}
+<div class="Maglione grigio">
+	<h2>Maglione grigio</h2>
+	<img src ="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTeMbqKqUNzuE0gwh3LcKtoEXWfyhDXZb2zVid3UbDh8iv6fw7zpLyw0bL6S-osvrVo823f2v9K09WgDLtyhS8cDRyf_cpN1qyQi0w_PZhJ9BsH53oKXqkMiUGPdPax_3EteU-KUhlUxUE&usqp=CAc">
+	<p>Maglione morbido e caldo in misto lana, ideale per le giornate fredde.</p>
+    <p><strong>Prezzo:</strong> 34,90 €</p>
+
+</div class ="Pantaloncini sportivi">
+<h2>pantaloncini sportivi</h2>
+	<img src ="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSHZUF1zZ8N4Jw3uPsHW5EpYkDjD_pPh-K6CeBvOPnA98PK0mC9NF_yhkm60sGGbEkIO280lqls4Mp5KQ32e3AmX8Tqw3Lp2Xr2ee3_grgNUwRpLSTOySmrUDoWeNDmGxPwl_9ULM4&usqp=CAc"
+	<p> leggeri e traspiranti, perfetti per l'attività fisica e il tempo libero.</p>
+    <p><strong>Prezzo:</strong> 22,90 €</p>
+
+</div class ="Vestito estivo ">
+<h2>Vestito estivo </h2>
+	<img src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwdnRx0yiTmgLn9CKoByrPkQloMAchVWdAsdgCV7rqMw&s=10"
+	<p> Abito fresco e leggero, ideale per un look solare e confortevole..</p>
+    <p><strong>Prezzo:</strong> 34,90  €</p>
+
+</div class ="Portafoglio ">
+<h2>Portafoglio </h2>
+	<img src =https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZmRRJS_DqCY21wbKjFMdgqNxnqCLQ8iJaFrQbFbyCDA&s=10
+	<p> Portafoglio compatto in ecopelle con scomparti organizzati per carte e contanti.</p>
+    <p><strong>Prezzo:</strong> 34,90  €</p>
+
